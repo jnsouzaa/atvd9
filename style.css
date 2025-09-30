@@ -1,0 +1,215 @@
+/* style.css */
+
+/* --- GERAL E FONTES --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1a1a2e; /* Fundo azul-escuro/roxo bem escuro */
+    color: #f0f0f0; /* Texto principal quase branco */
+    margin: 0;
+    padding: 0;
+}
+
+/* --- ESTRUTURA E CONTAINERS --- */
+.container {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #2c2c44; /* Fundo dos containers um pouco mais claro */
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    border: 1px solid #4a4a70;
+}
+
+/* Container específico para login/registrar */
+.container-auth {
+    max-width: 350px;
+}
+
+h2, h3 {
+    color: #c792ea; /* Títulos em um tom de roxo claro */
+    border-bottom: 2px solid #5a5a8a;
+    padding-bottom: 10px;
+}
+
+a {
+    color: #bb86fc; /* Links em roxo vibrante */
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* --- FORMULÁRIOS --- */
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #c792ea;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+textarea,
+select {
+    width: 100%;
+    padding: 12px;
+    background-color: #1a1a2e;
+    border: 1px solid #4a4a70;
+    border-radius: 5px;
+    color: #f0f0f0;
+    box-sizing: border-box; /* Garante que o padding não aumente a largura */
+    transition: all 0.3s ease-in-out;
+}
+
+input:focus, textarea:focus, select:focus {
+    outline: none;
+    border-color: #bb86fc;
+    box-shadow: 0 0 15px rgba(187, 134, 252, 0.5); /* Efeito glow no foco */
+}
+
+textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+/* --- BOTÕES COM EFEITO GLOW --- */
+.btn, button {
+    width: 100%;
+    padding: 12px 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    color: #ffffff;
+    background-color: #9370db; /* Roxo médio */
+    transition: all 0.3s ease-in-out;
+    /* Glow sutil no estado normal */
+    box-shadow: 0 0 8px rgba(147, 112, 219, 0.6);
+}
+
+.btn:hover, button:hover {
+    transform: translateY(-2px); /* Efeito de levantar ao passar o mouse */
+    background-color: #a380eb;
+    /* Glow mais intenso no hover */
+    box-shadow: 0 0 15px 5px rgba(147, 112, 219, 0.7);
+}
+
+/* --- MENU DE NAVEGAÇÃO --- */
+.navbar {
+    background-color: #2c2c44;
+    padding: 10px 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+    overflow: hidden;
+}
+
+.navbar a {
+    float: left;
+    display: block;
+    color: #f0f0f0;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    transition: background-color 0.3s, color 0.3s;
+    border-radius: 5px;
+}
+
+.navbar a:hover {
+    background-color: #4a4a70;
+    color: #ffffff;
+}
+
+.navbar a.active {
+    background-color: #9370db;
+    color: white;
+    box-shadow: 0 0 10px rgba(147, 112, 219, 0.7);
+}
+
+.navbar .logout {
+    float: right;
+}
+
+/* --- LISTA DE TAREFAS --- */
+.task-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.task-item {
+    background-color: #2c2c44;
+    border: 1px solid #4a4a70;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    transition: transform 0.2s;
+}
+
+.task-item:hover {
+    transform: scale(1.02);
+}
+
+.task-item h4 {
+    margin: 0 0 10px 0;
+    color: #c792ea;
+}
+
+.task-actions {
+    margin-top: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Espaçamento entre os itens de ação */
+}
+
+.task-actions button, .task-actions .btn-edit {
+    width: auto; /* Remove a largura de 100% dos botões nas ações */
+    padding: 8px 12px;
+}
+
+.btn-edit {
+    display: inline-block;
+    background-color: #ffc107;
+    color: #1a1a2e;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 0.9em;
+    font-weight: bold;
+    box-shadow: 0 0 8px rgba(255, 193, 7, 0.6);
+    transition: all 0.3s ease;
+}
+
+.btn-edit:hover {
+    background-color: #ffca2c;
+    box-shadow: 0 0 15px 5px rgba(255, 193, 7, 0.7);
+}
+
+/* --- MENSAGENS DE ERRO E SUCESSO --- */
+.error {
+    background-color: #5d2833;
+    color: #ffb4ab;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    border: 1px solid #ff8a80;
+}
+
+.success {
+    background-color: #2e5d3d;
+    color: #b9f6ca;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    border: 1px solid #69f0ae;
+}
+
+/* Links em páginas de autenticação */
+.nav {
+    margin-top: 20px;
+    text-align: center;
+}
